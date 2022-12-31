@@ -1,0 +1,47 @@
+Intended Audience
+------------------
+
+People with some familiarity in programming 
+- Mixed level experience and overlapping responsibilities in electrical engineering and software
+- Electrical engineers that are able to use software as an analysis tool
+
+Document Type
+--------------
+
+API (application programming interface) reference manual
+
+Necessary Information
+----------------------
+
+- all public function signatures
+- all environmental dependencies
+- typical use cases
+- performance limitations
+- known bugs
+- output format
+- contribution model
+
+Out of Scope
+-------------
+
+- python basics
+- electrical engineering basics
+- import/export to other simulation applications
+
+Target output documentation format
+-----------------------------------
+
+HTML for intended integration into Github
+
+Document Generation Tool
+-------------------------
+
+Doxygen
+
+Prerequisites 
+--------------
+recommended from software development team, to run documentation tool
+- public function signatures need to have docstrings
+- some already exist and are in restructured text format
+- unclear if that needs to be changed
+
