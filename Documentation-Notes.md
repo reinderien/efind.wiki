@@ -36,7 +36,7 @@ HTML for intended integration into Github
 Document Generation Tool
 -------------------------
 
-Doxygen
+[Doxygen](https://www.doxygen.nl/) 
 
 Prerequisites 
 --------------
