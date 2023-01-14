@@ -49,9 +49,9 @@ recommended from software development team, to run documentation tool
 
 Editing changes needed to API documentation
 
-- First page is blank
+- First page is blank    FIXED
 README
-- Readme needs to be moved into the main page
+- Readme needs to be moved into the main page      FIXED
 - README: change "introduce as little error as possible." to "introduce as few errors as possible"
 - 4th bulletpoint needs a comma after the word "user" and before "in there own script"
 
